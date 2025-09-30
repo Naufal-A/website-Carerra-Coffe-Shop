@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(222, 222, 222, 1) 100%
+  );
+  overflow-x: hidden;
+}
+/* Header */
+header section {
+  background-color: #f8f5f0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 40px 0;
+}
+header .container {
+  margin: 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4b2e2e;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+nav ul li a:hover {
+  color: #b5651d;
+}
+.social a img {
+  width: 24px;
+  height: 24px;
+}
+header.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+nav ul li a.active {
+  color: #b5651d;
+  font-weight: bold;
+  border-bottom: 2px solid #b5651d;
+}
+
+/* CArd menu */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 50px;
+}
+main.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1500px;
+}
+
+.card {
+  background-color: rgb(255, 255, 255);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.096);
+  width: 425px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+  color: #ffffff;
+}
+
+.card p {
+  color: #616161;
+}
+
+main h1 {
+  color: #6d4833;
+}
+
+/* Footer */
+footer {
+  background-color: #352323;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+footer .container {
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-left h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.footer-left p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer-right {
+  padding-top: 15px;
+}
+
+.footer-right a {
+  margin-right: 15px;
+}
+
+.footer-right img {
+  width: 28px;
+  height: 28px;
+  transition: 0.3s;
+}
+
+.footer-right img:hover {
+  filter: brightness(0.7) invert(1);
+}
